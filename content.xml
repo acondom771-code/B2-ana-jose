@@ -1,0 +1,1220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260410173433OJJEY2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260410173433DOOXD2</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Programa específico de Lectoescritura: Aprendemos a leer y escribir como escritores</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ana José Guerrero Jimenez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Este programa específico persigue la adquisición y el correcto uso de la lectoescritura como herramienta precursora para la adquisición de los contenidos curriculares, utilizando como método de aprendizaje la motivación e interés de la tecnología aportando esta la versatilidad, rapidez y facilidad en la presentación de los contenidos.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775835238200</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnt2g7bt-ph9l71pnk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Aprendemos a leer y escribir como escritores</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Aprendemos a leer y escribir como escritores</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Aprendemos a leer y escribir como escritores</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Aprendemos a leer y escribir como escritores</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnt2g7bt-ph9l71pnk</odePageId>
+      <odeBlockId>20260409110926MDUOTK</odeBlockId>
+      <blockName>2.1 infografía &quot;Comenzamos nuestro proyecto&quot;</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7bt-ph9l71pnk</odePageId>
+          <odeBlockId>20260409110926MDUOTK</odeBlockId>
+          <odeIdeviceId>20260408190420741I6R</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><img src="{{context_path}}/content/resources/20260408190420741I6R/2.1_Infografia_Comenzamos_nuestro_proyecto_Ana_Guerrero.jpg" width="736" height="1840" alt=""></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408190420741I6R","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/20260408190420741I6R/2.1_Infografia_Comenzamos_nuestro_proyecto_Ana_Guerrero.jpg\" width=\"736\" height=\"1840\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnt2g7bv-af1gocp25</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¡Siéntete seguro al hacer tus trabajos digitales!</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡Siéntete seguro al hacer tus trabajos digitales!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡Siéntete seguro al hacer tus trabajos digitales!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnt2g7bv-af1gocp25</odePageId>
+      <odeBlockId>20260409110926NWGKZD</odeBlockId>
+      <blockName>2.3 Infografía licencias y seguridad</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7bv-af1gocp25</odePageId>
+          <odeBlockId>20260409110926NWGKZD</odeBlockId>
+          <odeIdeviceId>20260408193632367394</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><img src="{{context_path}}/content/resources/20260408193632367394/mceclip0.jpg"></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408193632367394","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/20260408193632367394/mceclip0.jpg\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnt2g7bw-0wi50u1wo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Qué vamos a usar?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vamos a usar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vamos a usar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnt2g7bw-0wi50u1wo</odePageId>
+      <odeBlockId>20260409110926DCCMDS</odeBlockId>
+      <blockName>4.1 Recurso para el producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7bw-0wi50u1wo</odePageId>
+          <odeBlockId>20260409110926DCCMDS</odeBlockId>
+          <odeIdeviceId>20260408194009933355</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>¡Hola, compañeros!</p>
+<p>Como herramienta digital para el desarrollo del programa específico de lectoescritura para mi alumnado he elegido la plataforma Dytective, de Change Dyslexia. Es una herramienta con base científica diseñada para mejorar la lectoescritura. En el caso de mi alumnado con NEAE de 2º de Educación Primaria, es especialmente útil porque ayuda notablemente a la mejora de las dificultades de aprendizaje detectadas en el alumnado.</p>
+<p>Por un lado, esta plataforma permite llevar a cabo un entrenamiento personalizado con ejercicios adaptados a las fortalezas y debilidades de cada alumno o alumna, haciendo hincapié especialmente en las dificultades. Además, realiza un enfoque en la ortografía, en las habilidades de fonología segmental (conciencia fonológica) y en la memoria de trabajo, prerrequisitos necesarios para el desarrollo de la fluidez y comprensión lectora, así como de la expresión escrita. Por último, es una herramienta potencialmente motivacional, ya que el alumnado lo visualizan como un videojuego, por lo que reduce la frustración que a veces sienten al enfrentarse a un texto largo en papel.</p>
+<p>Quiero destacar también que la plataforma te permite realizar pruebas donde se visualizan los avances del alumnado, que temporaliza las sesiones diarias en 15 minutos para no fomentar el exceso uso de pantallas, en formato estaciones de aprendizaje y, además, ofrece al docente un informe de seguimiento del alumnado permitiendo ver qué dificultades mantiene el alumnado para que así sean reforzadas de forma individual y directa. Sin embargo, como inconveniente es que es necesario tener licencia desde el centro educativo.</p>
+<p>¡Gracias por tu atención!</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408194009933355","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Hola, compañeros!</p>\n<p>Como herramienta digital para el desarrollo del programa específico de lectoescritura para mi alumnado he elegido la plataforma Dytective, de Change Dyslexia. Es una herramienta con base científica diseñada para mejorar la lectoescritura. En el caso de mi alumnado con NEAE de 2º de Educación Primaria, es especialmente útil porque ayuda notablemente a la mejora de las dificultades de aprendizaje detectadas en el alumnado.</p>\n<p>Por un lado, esta plataforma permite llevar a cabo un entrenamiento personalizado con ejercicios adaptados a las fortalezas y debilidades de cada alumno o alumna, haciendo hincapié especialmente en las dificultades. Además, realiza un enfoque en la ortografía, en las habilidades de fonología segmental (conciencia fonológica) y en la memoria de trabajo, prerrequisitos necesarios para el desarrollo de la fluidez y comprensión lectora, así como de la expresión escrita. Por último, es una herramienta potencialmente motivacional, ya que el alumnado lo visualizan como un videojuego, por lo que reduce la frustración que a veces sienten al enfrentarse a un texto largo en papel.</p>\n<p>Quiero destacar también que la plataforma te permite realizar pruebas donde se visualizan los avances del alumnado, que temporaliza las sesiones diarias en 15 minutos para no fomentar el exceso uso de pantallas, en formato estaciones de aprendizaje y, además, ofrece al docente un informe de seguimiento del alumnado permitiendo ver qué dificultades mantiene el alumnado para que así sean reforzadas de forma individual y directa. Sin embargo, como inconveniente es que es necesario tener licencia desde el centro educativo.</p>\n<p>¡Gracias por tu atención!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnt2g7bw-rey6gfgw6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnt2g7bw-rey6gfgw6</odePageId>
+      <odeBlockId>20260409110926QDCWWQ</odeBlockId>
+      <blockName>5.1 Curación de contenidos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7bw-rey6gfgw6</odePageId>
+          <odeBlockId>20260409110926QDCWWQ</odeBlockId>
+          <odeIdeviceId>202604081942187120PM</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>1. Recursos para el alumnado</p>
+<p>He utilizado Padlet para crear un muro visual donde el alumnado y sus familias pueden acceder directamente a herramientas de práctica, tutoriales de caligrafía y juegos de conciencia fonológica. Está diseñado para ser intuitivo y facilitar su autonomía en el proyecto.</p>
+<p>2. Herramientas de gestión docente</p>
+<p>Para mi recopilación personal de herramientas de gestión, creación de materiales y seguimiento del alumnado, he optado por Symbaloo. En este tablero he organizado los accesos directos a plataformas de evaluación, generadores de fichas adaptadas y blog de audición y lenguaje que consulto diariamente.</p>
+<p>¡Muchas gracias!</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604081942187120PM","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. Recursos para el alumnado</p>\n<p>He utilizado Padlet para crear un muro visual donde el alumnado y sus familias pueden acceder directamente a herramientas de práctica, tutoriales de caligrafía y juegos de conciencia fonológica. Está diseñado para ser intuitivo y facilitar su autonomía en el proyecto.</p>\n<p>2. Herramientas de gestión docente</p>\n<p>Para mi recopilación personal de herramientas de gestión, creación de materiales y seguimiento del alumnado, he optado por Symbaloo. En este tablero he organizado los accesos directos a plataformas de evaluación, generadores de fichas adaptadas y blog de audición y lenguaje que consulto diariamente.</p>\n<p>¡Muchas gracias!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnt2g7bw-rey6gfgw6</odePageId>
+      <odeBlockId>20260409110926EGITJT</odeBlockId>
+      <blockName>Padlet</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7bw-rey6gfgw6</odePageId>
+          <odeBlockId>20260409110926EGITJT</odeBlockId>
+          <odeIdeviceId>20260408195550531OIP</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/afxhwy4tejdsggjw" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet"></a></div>
+</div><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408195550531OIP","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/afxhwy4tejdsggjw\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnt2g7bw-rey6gfgw6</odePageId>
+      <odeBlockId>20260409110926MRTPWC</odeBlockId>
+      <blockName>Symbaloo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7bw-rey6gfgw6</odePageId>
+          <odeBlockId>20260409110926MRTPWC</odeBlockId>
+          <odeIdeviceId>20260408200010963RW9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><a href="https://www.symbaloo.com/shared/AAAABiEGucwAA42ADtBhQw==" target="_blank" id="link_1" rel="noopener"><img src="{{context_path}}/content/resources/20260408200010963RW9/mceclip2.png"></a></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408200010963RW9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/shared/AAAABiEGucwAA42ADtBhQw==\" target=\"_blank\" id=\"link_1\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/20260408200010963RW9/mceclip2.png\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnt2g7by-znef8h68s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Temporalización de actividades</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización de actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización de actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnt2g7by-znef8h68s</odePageId>
+      <odeBlockId>20260409110926WYQMJC</odeBlockId>
+      <blockName>7.1 Línea temporal de organización</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7by-znef8h68s</odePageId>
+          <odeBlockId>20260409110926WYQMJC</odeBlockId>
+          <odeIdeviceId>20260408194602998K8N</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><img src="{{context_path}}/content/resources/20260408194602998K8N/mceclip1.png"></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408194602998K8N","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/20260408194602998K8N/mceclip1.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnt2g7by-hdf9cmfaz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Qué evaluamos?</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué evaluamos?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué evaluamos?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnt2g7by-hdf9cmfaz</odePageId>
+      <odeBlockId>20260409110926SSJQEH</odeBlockId>
+      <blockName>6.1 Asociamos tareas a criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7by-hdf9cmfaz</odePageId>
+          <odeBlockId>20260409110926SSJQEH</odeBlockId>
+          <odeIdeviceId>202604091154204301O6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><embed width="100%" height="150" src="{{context_path}}/content/resources/202604091154204301O6/6.1._Asociamos_tareas_a_Criterios_de_evaluacion_.pdf" type="application/pdf"><br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604091154204301O6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><embed width=\"100%\" height=\"150\" src=\"{{context_path}}/content/resources/202604091154204301O6/6.1._Asociamos_tareas_a_Criterios_de_evaluacion_.pdf\" type=\"application/pdf\"></embed><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnt2g7bz-q24h8bcc8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Cómo lo evaluamos?</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo lo evaluamos?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo lo evaluamos?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnt2g7bz-q24h8bcc8</odePageId>
+      <odeBlockId>20260409110926YCKGJJ</odeBlockId>
+      <blockName>8.1 Elegimos y creamos los instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7bz-q24h8bcc8</odePageId>
+          <odeBlockId>20260409110926YCKGJJ</odeBlockId>
+          <odeIdeviceId>20260409115726163HEO</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><embed width="100%" height="150" src="{{context_path}}/content/resources/20260409115726163HEO/8.1_Elegimos_y_creamos_los_instrumentos_de_evaluacion-_Ana_Guerrero.pdf" type="application/pdf"><br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260409115726163HEO","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><embed width=\"100%\" height=\"150\" src=\"{{context_path}}/content/resources/20260409115726163HEO/8.1_Elegimos_y_creamos_los_instrumentos_de_evaluacion-_Ana_Guerrero.pdf\" type=\"application/pdf\"></embed><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnt2g7bz-er7oclueq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnt2g7bz-er7oclueq</odePageId>
+      <odeBlockId>20260409110926BAIPNS</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7bz-er7oclueq</odePageId>
+          <odeBlockId>20260409110926BAIPNS</odeBlockId>
+          <odeIdeviceId>20260408201233547JC7</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td>Programa específico de Lectoescritura: Aprendemos a leer y escribir como escritores</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>Este programa específico persigue la adquisición y el correcto uso de la lectoescritura como herramienta precursora para la adquisición de los contenidos curriculares, utilizando como método de aprendizaje la motivación e interés de la tecnología aportando esta la versatilidad, rapidez y facilidad en la presentación de los contenidos.</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td>Ana José Guerrero Jimenez</td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td>creative commons: attribution - share alike 4.0</td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnt2g7bz-2xelsyykj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnt2g7bz-2xelsyykj</odePageId>
+      <odeBlockId>20260409110926VRXEIY</odeBlockId>
+      <blockName>Guía didáctica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnt2g7bz-2xelsyykj</odePageId>
+          <odeBlockId>20260409110926VRXEIY</odeBlockId>
+          <odeIdeviceId>20260408202112064QWT</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Programa Específico de LEctoescritura: Aprendemos a leer y escribir como escritores</p>
+<p>Esta guía tiene como objetivo facilitar la implementación del P.E. en el alumnado NEAE de 2º de Educación Primaria, asegurando la alineación con el currículo oficial de Andalucía y el uso eficiente de las herramientas digitales.</p>
+<p>1. Relación de Tareas y Elementos Curriculares</p>
+<p>A continuación, se detalla la vinculación entre las actividades propuestas y los criterios de evaluación de la Orden de 30 de mayo de 2023.</p>
+<div class="exe-layout-3-cols exe-clear">
+<div class="exe-col exe-col-1">
+<p style="text-align: center;">TAREA</p>
+<p>1. Entrenamiento con Dytective</p>
+<p></p>
+<p></p>
+<p>2. El muro de las palabras</p>
+<p></p>
+<p></p>
+<p>3. Cuentacuentos en audio</p>
+<p></p>
+<p></p>
+<p>4. Bingo de las sílabas trabadas</p>
+<p></p>
+<p></p>
+<p>5. Mi diario visual</p>
+</div>
+<div class="exe-col exe-col-2">
+<p style="text-align: center;">COMPETENCIA ESPECíFICA</p>
+<p style="text-align: center;">CP2. Comunicarse de forma eficaz.</p>
+<p></p>
+<p style="text-align: center;">CCL3. Localizar y seleccionar información.</p>
+<p></p>
+<p></p>
+<p style="text-align: center;">CCL1. Expresar contenidos de forma oral.</p>
+<p></p>
+<p style="text-align: center;">CD1. Uso seguro y crítico de la tecnología.</p>
+<p></p>
+<p style="text-align: center;">CCL1. Comprensión oral y multimodal, fomentando la escucha activa y el respeto.</p>
+</div>
+<div class="exe-col exe-col-3">
+<p style="text-align: center;">CRITERIO DE EVALUACIÓN</p>
+<p style="text-align: right;">4.1. Leer textos con fluidez y entonación adecuadas.</p>
+<p></p>
+<p style="text-align: right;">5.1. Redactar textos sencillos con caligrafía legible y normas ortográficas.</p>
+<p></p>
+<p style="text-align: right;">2.1. Comprender y producir mensajes orales sencillos.<br></p>
+<p></p>
+<p style="text-align: right;">5.2. Revisar y mejorar los textos propios de forma acompañada.</p>
+<p></p>
+<p></p>
+<p style="text-align: right;">1.1. Mostrar interés y respeto por las producciones propias y ajenas.</p>
+</div>
+</div>
+<p><br>2. Recomendaciones Metodológicas</p>
+<p>Para una aplicación exitosa, se sugiere al profesorado tener en cuenta los siguientes principios:</p>
+<ul>
+<li>Fomento de la Autonomía: Aunque el alumnado de 2º de Primaria requiere guía, las herramientas como Dytective o Padlet están diseñadas para que ellos tomen el control. Permita que exploren las interfaces antes de comenzar la tarea evaluable.</li>
+<li>Agrupamientos Flexibles: La combinación de trabajo individual (personalización) y por parejas (aprendizaje entre iguales) es vital para atender a los niños con dificultades de aprendizaje sin segregarlos del grupo.</li>
+<li>Cultura del Feedback: Use la rúbrica digital no solo para calificar, sino para mostrar al alumnado "dónde están" y "cómo pueden llegar al siguiente nivel".</li>
+</ul>
+<p>3. Observaciones sobre el Uso de Tecnología</p>
+<p>En cumplimiento del Marco de Referencia de la Competencia Digital Docente:</p>
+<ul>
+<li>Entornos Seguros: Se recomienda encarecidamente el uso de plataformas de comunicación oficial debido a su cumplimiento con la RGPD y su integración con el cuaderno de Séneca.</li>
+<li>Accesibilidad: Para alumnos con dificultades de lectoescritura persistentes, active las funciones de "dictado por voz" o "lectura inmersiva" disponibles en Google Workspace o tablets para garantizar su participación.</li>
+<li>Plan de Contingencia: Como se detalla en la planificación, cuente siempre con una versión analógica (tarjetas físicas, fichas impresas) por si la conectividad del centro sufriera interrupciones.</li>
+</ul>
+<p>4. Recursos Necesarios</p>
+<ul>
+<li>Dispositivos móviles (Tablets/Chromebooks) con cascos/auriculares para las grabaciones.</li>
+<li>Pizarra Digital Interactiva (PDI) para las sesiones de gran grupo.</li>
+<li>Cuentas corporativas @g.educaand.es tanto para docente como para alumnado.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408202112064QWT","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Programa Específico de LEctoescritura: Aprendemos a leer y escribir como escritores</p>\n<p>Esta guía tiene como objetivo facilitar la implementación del P.E. en el alumnado NEAE de 2º de Educación Primaria, asegurando la alineación con el currículo oficial de Andalucía y el uso eficiente de las herramientas digitales.</p>\n<p>1. Relación de Tareas y Elementos Curriculares</p>\n<p>A continuación, se detalla la vinculación entre las actividades propuestas y los criterios de evaluación de la Orden de 30 de mayo de 2023.</p>\n<div class=\"exe-layout-3-cols exe-clear\">\n<div class=\"exe-col exe-col-1\">\n<p style=\"text-align: center;\">TAREA</p>\n<p>1. Entrenamiento con Dytective</p>\n<p></p>\n<p></p>\n<p>2. El muro de las palabras</p>\n<p></p>\n<p></p>\n<p>3. Cuentacuentos en audio</p>\n<p></p>\n<p></p>\n<p>4. Bingo de las sílabas trabadas</p>\n<p></p>\n<p></p>\n<p>5. Mi diario visual</p>\n</div>\n<div class=\"exe-col exe-col-2\">\n<p style=\"text-align: center;\">COMPETENCIA ESPECíFICA</p>\n<p style=\"text-align: center;\">CP2. Comunicarse de forma eficaz.</p>\n<p></p>\n<p style=\"text-align: center;\">CCL3. Localizar y seleccionar información.</p>\n<p></p>\n<p></p>\n<p style=\"text-align: center;\">CCL1. Expresar contenidos de forma oral.</p>\n<p></p>\n<p style=\"text-align: center;\">CD1. Uso seguro y crítico de la tecnología.</p>\n<p></p>\n<p style=\"text-align: center;\">CCL1. Comprensión oral y multimodal, fomentando la escucha activa y el respeto.</p>\n</div>\n<div class=\"exe-col exe-col-3\">\n<p style=\"text-align: center;\">CRITERIO DE EVALUACIÓN</p>\n<p style=\"text-align: right;\">4.1. Leer textos con fluidez y entonación adecuadas.</p>\n<p></p>\n<p style=\"text-align: right;\">5.1. Redactar textos sencillos con caligrafía legible y normas ortográficas.</p>\n<p></p>\n<p style=\"text-align: right;\">2.1. Comprender y producir mensajes orales sencillos.<br /></p>\n<p></p>\n<p style=\"text-align: right;\">5.2. Revisar y mejorar los textos propios de forma acompañada.</p>\n<p></p>\n<p></p>\n<p style=\"text-align: right;\">1.1. Mostrar interés y respeto por las producciones propias y ajenas.</p>\n</div>\n</div>\n<p><br />2. Recomendaciones Metodológicas</p>\n<p>Para una aplicación exitosa, se sugiere al profesorado tener en cuenta los siguientes principios:</p>\n<ul>\n<li>Fomento de la Autonomía: Aunque el alumnado de 2º de Primaria requiere guía, las herramientas como Dytective o Padlet están diseñadas para que ellos tomen el control. Permita que exploren las interfaces antes de comenzar la tarea evaluable.</li>\n<li>Agrupamientos Flexibles: La combinación de trabajo individual (personalización) y por parejas (aprendizaje entre iguales) es vital para atender a los niños con dificultades de aprendizaje sin segregarlos del grupo.</li>\n<li>Cultura del Feedback: Use la rúbrica digital no solo para calificar, sino para mostrar al alumnado \"dónde están\" y \"cómo pueden llegar al siguiente nivel\".</li>\n</ul>\n<p>3. Observaciones sobre el Uso de Tecnología</p>\n<p>En cumplimiento del Marco de Referencia de la Competencia Digital Docente:</p>\n<ul>\n<li>Entornos Seguros: Se recomienda encarecidamente el uso de plataformas de comunicación oficial debido a su cumplimiento con la RGPD y su integración con el cuaderno de Séneca.</li>\n<li>Accesibilidad: Para alumnos con dificultades de lectoescritura persistentes, active las funciones de \"dictado por voz\" o \"lectura inmersiva\" disponibles en Google Workspace o tablets para garantizar su participación.</li>\n<li>Plan de Contingencia: Como se detalla en la planificación, cuente siempre con una versión analógica (tarjetas físicas, fichas impresas) por si la conectividad del centro sufriera interrupciones.</li>\n</ul>\n<p>4. Recursos Necesarios</p>\n<ul>\n<li>Dispositivos móviles (Tablets/Chromebooks) con cascos/auriculares para las grabaciones.</li>\n<li>Pizarra Digital Interactiva (PDI) para las sesiones de gran grupo.</li>\n<li>Cuentas corporativas @g.educaand.es tanto para docente como para alumnado.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
